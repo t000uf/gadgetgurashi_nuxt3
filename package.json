@@ -16,8 +16,8 @@
         "@nuxtjs/eslint-config-typescript": "^12.0.0",
         "@types/node": "^24.19.4",
         "@volar/typescript": "^2.4.31",
-        "eslint": "^10.15.0",
-        "eslint-config-prettier": "^10.1.8",
+        "eslint": "^10.16.0",
+        "eslint-config-prettier": "^10.1.9",
         "nuxt": "^4.6.4",
         "typescript": "^5.0.4",
         "vue-tsc": "^3.3.14"
