@@ -14,13 +14,13 @@
     "devDependencies": {
         "@nuxtjs/eslint-config": "^12.0.0",
         "@nuxtjs/eslint-config-typescript": "^12.0.0",
-        "@types/node": "^24.19.4",
-        "@volar/typescript": "^2.4.31",
-        "eslint": "^10.15.0",
-        "eslint-config-prettier": "^10.1.8",
-        "nuxt": "^4.6.4",
+        "@types/node": "^24.19.5",
+        "@volar/typescript": "^2.4.33",
+        "eslint": "^10.16.0",
+        "eslint-config-prettier": "^10.1.9",
+        "nuxt": "^4.7.1",
         "typescript": "^5.0.4",
-        "vue-tsc": "^3.3.14"
+        "vue-tsc": "^3.4.0"
     },
     "dependencies": {
         "@nuxtjs/sitemap": "^8.6.2",
